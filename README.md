@@ -4,7 +4,7 @@ A complete processing pipeline for multi-parametric MRI (mpMRI) data of prostate
 
 ## Overview
 
-This pipeline was developed for a study of **93 prostate cancer patients** at Dongfang Hospital, using **T2-weighted (T2), diffusion-weighted imaging (DWI), and apparent diffusion coefficient (ADC)** MRI sequences. The goal is to extract imaging-derived features from nnUNet segmentation masks and combine them with clinical variables to predict lymph node metastasis.
+This pipeline was developed for a study of **prostate cancer patients** , using **T2-weighted (T2), diffusion-weighted imaging (DWI), and apparent diffusion coefficient (ADC)** MRI sequences. The goal is to extract imaging-derived features from nnUNet segmentation masks and combine them with clinical variables to predict lymph node metastasis.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
@@ -260,18 +260,7 @@ project_root/
 | Registration interpolation | BSpline | For DWI/ADC registration to T2 space |
 | Mask interpolation | Nearest-neighbor | For all mask resampling operations |
 
-## Citation
 
-If you use this pipeline in your research, please cite:
-
-```bibtex
-@article{YourPaper2026,
-  title={Multi-parametric MRI-derived Biomarkers for Prostate Cancer Lymph Node Metastasis Prediction},
-  author={Your Names},
-  journal={Your Journal},
-  year={2026}
-}
-```
 
 ## License
 
