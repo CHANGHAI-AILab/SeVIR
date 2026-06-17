@@ -1,10 +1,10 @@
-# Prostate MRI Lymph Node Metastasis Prediction Pipeline
+# Prostate MRI Prediction Pipeline
 
-A complete processing pipeline for multi-parametric MRI (mpMRI) data of prostate cancer patients, covering DICOM-to-NIfTI conversion, spatial registration, field-of-view alignment, nnUNet preprocessing, and quantitative imaging biomarker extraction for lymph node metastasis prediction.
+A complete processing pipeline for multi-parametric MRI (mpMRI) data of prostate cancer patients, covering DICOM-to-NIfTI conversion, spatial registration, field-of-view alignment, nnUNet preprocessing, and quantitative imaging biomarker extraction for prediction.
 
 ## Overview
 
-This pipeline was developed for a study of **prostate cancer patients** , using **T2-weighted (T2), diffusion-weighted imaging (DWI), and apparent diffusion coefficient (ADC)** MRI sequences. The goal is to extract imaging-derived features from nnUNet segmentation masks and combine them with clinical variables to predict lymph node metastasis.
+This pipeline was developed for a study of **prostate cancer patients** , using **T2-weighted (T2), diffusion-weighted imaging (DWI), and apparent diffusion coefficient (ADC)** MRI sequences. The goal is to extract imaging-derived features from nnUNet segmentation masks and combine them with clinical variables to predict.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
@@ -74,7 +74,7 @@ python step1_dicom_to_nifti.py  # Edit DICOM_ROOT_FOLDER and OUTPUT_ROOT_FOLDER 
 
 **Script**: `step2_find_common_patients.py`
 
-Computes the set intersection of filenames across T2, DWI, and ADC directories. Only patients with complete mpMRI data (all three modalities) are retained. This reduces the cohort from 127/117/104 to **93 patients**.
+Computes the set intersection of filenames across T2, DWI, and ADC directories. Only patients with complete mpMRI data (all three modalities) are retained. This reduces the cohort from 127/117/104 to ** patients**.
 
 ```bash
 python step2_find_common_patients.py
